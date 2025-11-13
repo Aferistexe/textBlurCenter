@@ -1,0 +1,70 @@
+body{
+font-family: monospace;
+}
+
+body main section img{
+    display: block;
+    width: 40%;
+    margin: 0 auto;
+    filter: blur(50px);
+}
+body main section div {
+    top:30%;
+    left: 35%;
+    text-align: center;
+    position: absolute;
+    width: 600px;
+}
+section{
+    position: relative;
+    width: 100%;
+    max-width: 1200;
+    overflow: hidden;
+}
+h1{
+    color: rgb(189, 45, 9);
+    font-size: 30px;
+}
+h2{
+    color: rgb(15, 16, 63);
+    font-size: 50px;
+}
+p{
+    color: rgb(15, 16, 63);
+    font-weight: 900;    
+    font-size: 20px;
+}
+
+ul{
+    padding-top: 50 px;
+    display: flex;
+    justify-content: end;
+    gap: 50px;
+    padding-right: 100px;
+    align-items: center;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+    font-weight:bold;    
+
+}
+button{
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 15px;
+    background:     rgb(35, 37, 150);
+    color: white;
+    cursor: pointer;
+    border: none;
+    
+}
+button:hover{
+     background:     rgb(49, 52, 206);
+
+}
+.imgd{
+    width: 128px;
+    padding-right: 1100px;
+}
